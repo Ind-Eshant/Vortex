@@ -1,0 +1,20 @@
+
+{
+    "OWNER_IDS": [
+        "youruserid1",
+        "youruserid2"
+    ],
+    "TOKEN": "",
+    "BotName": "YourbotName",
+    "serverLink": "yourbotserver",
+    "wh_cl": "webhook",
+    "wh_bl": "hwebhook",
+    "statusText": ".help",
+    "EXTENSIONS": [
+        "cogs.events"
+    ],
+    "np": [
+        "enter your user id here"
+
+    ]
+}
